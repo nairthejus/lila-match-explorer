@@ -13,6 +13,28 @@ This version focuses specifically on the **Ambrose Valley map**, allowing for de
 
 ---
 
+## Uploading Match Data
+
+To use the tool, upload the provided parquet match data files directly within the app.
+
+### Steps:
+
+1. Launch the app
+2. Use the **file uploader** at the top of the interface
+3. Upload one or more `.parquet` files
+4. Select a match from the dropdown to begin exploration
+
+### Notes:
+
+* The tool is designed to work with the provided dataset format
+* Multiple files can be uploaded to explore different matches
+* Data is processed locally within the app session
+* Please ensure the uploaded data corresponds to an Ambrose Valley match
+
+This approach allows flexible exploration without requiring pre-loaded datasets.
+
+---
+
 ## Key Features
 
 * **Minimap Visualization (Ambrose Valley)**
